@@ -19,6 +19,7 @@
   var house=document.getElementById('house');
   function toggle(){
     document.querySelectorAll('#wins .win').forEach(function(w){ w.classList.remove('glow'); w.style.opacity=''; w.classList.toggle('off'); });
+    house.classList.toggle('pet-active');
   }
   house.addEventListener('click',toggle);
   house.addEventListener('keydown',function(e){ if(e.key==='Enter'||e.key===' '){e.preventDefault();toggle();} });

@@ -39,6 +39,11 @@ nav .btn{padding:7px 20px}
 .glow{animation:glow 1.8s ease-out 1}
 @keyframes glow{from{opacity:.1}to{opacity:.95}}
 .hint{font-size:.85rem;text-align:center;opacity:.65;margin-top:6px}
+.pet-totem{filter:drop-shadow(0 5px 4px rgba(0,0,0,.18))}
+.pet-totem .person-arm{transform-origin:76px 307px;transition:transform .35s ease}
+.house.pet-active .pet-totem .person-arm{transform:rotate(-12deg) translate(-3px,-4px)}
+.house.pet-active .pet-totem ellipse{animation:cat-nudge .55s ease-in-out 2}
+@keyframes cat-nudge{50%{transform:translateY(-4px)}}
 
 section{padding:88px 0}
 .head{margin-bottom:44px;max-width:34em}
